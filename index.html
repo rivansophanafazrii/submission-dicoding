@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rivan SF</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo"><a href="#">Rivan SF</a></div>
+        <ul class="link">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+        <a
+          href="https://www.dicoding.com/users/rivansf/"
+          target="_blank"
+          class="action_btn"
+          >Profil Dicoding</a
+        >
+        <div class="toggle_btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+
+      <div class="dropdown_menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Kontak</a></li>
+        <li>
+          <a href="https://www.dicoding.com/users/rivansf/" class="action_btn"
+            >Profil Dicoding</a
+          >
+        </li>
+      </div>
+    </header>
+
+    <main>
+      <div id="content">
+        <article id="home" class="card hero">
+          <h1>Halo, Saya Rivan Sophana Fazri</h1>
+          <p>
+            Mahasiswa Teknologi Informasi yang berfokus pada pengembangan web
+            responsif dan pengalaman pengguna yang intuitif.
+          </p>
+          <a href="#contact" class="cta">Hubungi Saya</a>
+        </article>
+
+        <article id="about" class="card">
+          <h2>Tentang Saya</h2>
+          <p>
+            Saya memiliki minat besar dalam menciptakan antarmuka yang bersih
+            dan fungsional. Saat ini aktif menempuh pendidikan di Universitas
+            Muhammadiyah Kuningan, fokus mendalami dunia Frontend Development.
+          </p>
+        </article>
+
+        <article id="blog" class="card">
+          <div class="blog-header">
+            <h2>Blog Terbaru</h2>
+          </div>
+
+          <div class="blog-grid" id="blogContainer">
+            <div class="blog-card">
+              <div class="blog-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=400&q=80"
+                  alt="HTML CSS"
+                />
+                <span class="category">Tutorial</span>
+              </div>
+              <div class="blog-info">
+                <h3>Belajar Dasar HTML & CSS</h3>
+                <p>
+                  Panduan lengkap memahami struktur website dari nol hingga
+                  mahir...
+                </p>
+                <a href="#" class="read-more-btn"
+                  >Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80"
+                  alt="Javascript"
+                />
+                <span class="category">Coding</span>
+              </div>
+              <div class="blog-info">
+                <h3>Tips Menjadi Web Developer</h3>
+                <p>
+                  Langkah praktis bagi mahasiswa untuk memulai karir di industri
+                  teknologi.
+                </p>
+                <a href="#" class="read-more-btn"
+                  >Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="blog-card hidden">
+              <div class="blog-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=400&q=80"
+                  alt="Tools"
+                />
+                <span class="category">Tools</span>
+              </div>
+              <div class="blog-info">
+                <h3>VS Code Extension Terbaik</h3>
+                <p>
+                  Meningkatkan produktivitas coding dengan ekstensi yang tepat.
+                </p>
+                <a href="#" class="read-more-btn"
+                  >Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="load-more-container">
+            <button id="loadMoreBtn" class="load-more-btn">
+              Lihat Semua Blog
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <aside>
+        <div class="profile-card">
+          <img
+            src="assets/img/rivansf.png"
+            alt="Rivan SF"
+            class="profile-img"
+          />
+          <div class="profile-content">
+            <h3>Biodata</h3>
+            <table class="biodata-table">
+              <tr>
+                <th><i class="fa-solid fa-user"></i> Nama</th>
+                <td>Rivan Sophana Fazri</td>
+              </tr>
+              <tr>
+                <th><i class="fa-solid fa-calendar-days"></i> TTL</th>
+                <td>Kuningan, 15 Maret 2004</td>
+              </tr>
+              <tr>
+                <th><i class="fa-solid fa-location-dot"></i> Alamat</th>
+                <td>Longkewang, Ciniru, Kuningan, Jawa Barat</td>
+              </tr>
+              <tr>
+                <th><i class="fa-solid fa-gamepad"></i> Hobi</th>
+                <td>Bermain Game</td>
+              </tr>
+              <tr>
+                <th><i class="fa-solid fa-star"></i> Motto</th>
+                <td>
+                  Hidup adalah tantangan yang harus dijalani dengan semangat tak
+                  tergoyahkan.
+                </td>
+              </tr>
+            </table>
+            <div class="aside-social">
+              <a href="https://www.youtube.com/@Vanz."><i class="fab fa-youtube"></i></a>
+              <a href="https://www.instagram.com/rivansophanafazri"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Dibuat 2025 dengan ❤️ oleh <strong>Rivan Sophana Fazri</strong></p>
+    </footer>
+
+    <script>
+      const toggleBtn = document.querySelector(".toggle_btn");
+      const toggleBtnIcon = document.querySelector(".toggle_btn i");
+      const dropDownMenu = document.querySelector(".dropdown_menu");
+
+      toggleBtn.onclick = function () {
+        dropDownMenu.classList.toggle("open");
+        const isOpen = dropDownMenu.classList.contains("open");
+        toggleBtnIcon.classList = isOpen
+          ? "fa-solid fa-xmark"
+          : "fa-solid fa-bars";
+      };
+
+      // Logika untuk menampilkan blog yang tersembunyi
+      const loadMoreBtn = document.getElementById("loadMoreBtn");
+      const hiddenBlogs = document.querySelectorAll(".blog-card.hidden");
+
+      loadMoreBtn.onclick = function () {
+        hiddenBlogs.forEach((blog) => {
+          blog.classList.toggle("hidden");
+        });
+
+        if (loadMoreBtn.innerText === "Lihat Semua Blog") {
+          loadMoreBtn.innerText = "Sembunyikan";
+        } else {
+          loadMoreBtn.innerText = "Lihat Semua Blog";
+        }
+      };
+    </script>
+  </body>
+</html>
